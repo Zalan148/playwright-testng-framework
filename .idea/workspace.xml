@@ -5,17 +5,18 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="24ff1a2c-bfd6-4729-a539-b4b70a564a29" name="Changes" comment="Module 1 — Core Framework Foundation">
-      <change beforePath="$PROJECT_DIR$/.github/workflows/docker-tests.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/docker-tests.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.github/workflows/hybrid-tests.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/hybrid-tests.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.github/workflows/test-suite.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/test-suite.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.github/workflows/visual-regression.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/visual-regression.yml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/ci-cd-workflows.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/diagnostic-suite.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/docker-execution.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/functional-suite.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/hybrid-suite.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/load-testing.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/visual-regression.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/baseline/chromium/inventory.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/baseline/chromium/login.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/baseline/firefox/inventory.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/baseline/firefox/login.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/baseline/webkit/inventory.png" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/baseline/webkit/login.png" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/testng-chromium.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng-chromium.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/testng-firefox.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng-firefox.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/testng-webkit.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng-webkit.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
