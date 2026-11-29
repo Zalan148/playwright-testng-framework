@@ -42,3 +42,5 @@ build/
 .env
 videos/
 .idea/workspace.xml
+src/test/resources/config/secrets*.json
+src/test/resources/config.properties
