@@ -103,8 +103,11 @@ npm -v
 
 ## Quick Start
 
+All commands below should be executed from the project root directory.
+
 Install dependencies:
-```bash npm install 
+```bash 
+npm install 
 mvn install -DskipTests
 ```
 
