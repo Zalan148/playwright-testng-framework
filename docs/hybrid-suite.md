@@ -82,6 +82,8 @@ Hybrid tests use browser localStorage to bridge API-created data and frontend va
 
 ### Running the Hybrid Suite Locally
 
+All commands below should be executed from the project root directory.
+
 **Start the Mock Environment**
 
 Open a terminal and run:

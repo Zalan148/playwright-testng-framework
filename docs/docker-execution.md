@@ -10,13 +10,14 @@ For Docker execution through GitHub Actions, see [CI/CD Workflows](ci-cd-workflo
 
 ### Running Locally
 
+All commands below should be executed from the project root directory.
+
 **Prerequisites**
 
 * Docker Desktop installed and running.
 
 **Build the Docker Image**
 
-From the project root directory:\
 `docker build --platform linux/amd64 -t playwright-tests .`
 
 **Run the Container**
@@ -38,6 +39,10 @@ docker run --rm --platform linux/amd64 `
   -v ${PWD}/reports:/app/target/surefire-reports `
   playwright-tests
 ```
+
+Note: The Docker image is built and executed using `linux/amd64` to provide consistent browser compatibility across 
+platforms, including Apple Silicon systems where Firefox and WebKit container execution may otherwise encounter 
+issues.
 
 ### Viewing Reports
 

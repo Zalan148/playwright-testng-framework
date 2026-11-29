@@ -40,6 +40,8 @@ This ensures visual comparisons are performed against the correct browser-specif
 
 ### Running Visual Tests Locally
 
+All commands below should be executed from the project root directory.
+
 Execute the browser-specific visual suites:
 
 #### Chromium

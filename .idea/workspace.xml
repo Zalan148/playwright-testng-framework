@@ -5,18 +5,14 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="24ff1a2c-bfd6-4729-a539-b4b70a564a29" name="Changes" comment="Module 1 — Core Framework Foundation">
-      <change afterPath="$PROJECT_DIR$/docs/ci-cd-workflows.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/diagnostic-suite.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/docker-execution.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/functional-suite.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/hybrid-suite.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/load-testing.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/docs/visual-regression.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testng-chromium.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng-chromium.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testng-firefox.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng-firefox.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/testng-webkit.xml" beforeDir="false" afterPath="$PROJECT_DIR$/testng-webkit.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/ci-cd-workflows.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/ci-cd-workflows.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/diagnostic-suite.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/diagnostic-suite.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/docker-execution.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/docker-execution.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/functional-suite.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/functional-suite.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/hybrid-suite.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/hybrid-suite.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/docs/visual-regression.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/visual-regression.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />

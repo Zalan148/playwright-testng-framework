@@ -72,6 +72,8 @@ Typical uses:
 
 ### Running the Diagnostic Suite Locally
 
+All commands below should be executed from the project root directory.
+
 **Clean Previous Results**
 
 Remove any existing test artifacts:

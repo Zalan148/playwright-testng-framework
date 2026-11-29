@@ -51,20 +51,20 @@ testing using modern automation tooling.
 
 ## High-Level Architecture
 
-                                          GitHub Actions
-                                                │
+                                     GitHub Actions
+                                           │
 
-                          ┌─────────────────────┴─────────────────────┐
-                          ▼                                           ▼
-                      SauceDemo                                Mock Environment
-                                                               (Node.js + API)
-             ┌────────────┼────────────┐                 ┌────────────┼────────────┐
-             ▼                         ▼                 ▼            ▼            ▼
-          UI Testing             Visual Testing    API Testing   Hybrid Tests  Load Tests
+                     ┌─────────────────────┴────────────┐
+                     ▼                                  ▼
+                 SauceDemo                         Mock Environment
+                                                (Node.js + json-server)
+        ┌────────────┼─────────┐           ┌────────────┼────────────┐
+        ▼                      ▼           ▼            ▼            ▼
+    UI Testing         Visual Testing API Testing Hybrid Testing Load Testing
 
-                          └─────────────────────┬─────────────────────┘
-                                                ▼
-                                         Allure Reporting
+                     └─────────────────────┬────────────┘
+                                           ▼
+                                   Allure Reporting
 
 
 ## Example Screenshot
@@ -81,9 +81,16 @@ Cross-browser execution results aggregated into a single Allure report for Chrom
 
 - Java 21
 - Maven 3.9+
-- Node.js 24+
+- Node.js 18+
+- npm 10+
 - Git
-- Playwright supported browsers
+- Playwright browser binaries
+
+### Supported Platforms
+
+- macOS
+- Windows
+- Linux
 
 Verify installation:
 

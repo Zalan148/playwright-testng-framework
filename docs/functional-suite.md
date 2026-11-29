@@ -21,6 +21,8 @@ For further details, see:
 
 ### Running the Functional Suite Locally
 
+All commands below should be executed from the project root directory.
+
 **Start the Mock API and Frontend**
 
 Open a terminal and run:
