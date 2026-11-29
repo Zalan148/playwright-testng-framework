@@ -329,7 +329,7 @@ Baselines can be generated directly in GitHub Actions using the workflow's manua
 
 Generated baseline artifacts can then be downloaded and copied into:
 
-1. src/test/resources/baseline/<browser>/
+`<project-root>/src/test/resources/baseline/<browser>/`
 
 After committing the updated baselines, subsequent workflow executions compare against the approved CI-generated
 reference images.
@@ -342,7 +342,7 @@ The suite behaves as follows:
 * Browser-specific baselines prevent cross-browser rendering differences from producing false failures.
 * Current screenshots capture the latest rendered page.
 * Diff screenshots highlight visual differences.
-* Failure diagnostics and Allure reporting are generated automatically.
+* Failure diagnostics are generated automatically when a test fails.
 
 ### Visual Validation Flow
 ```text
@@ -411,7 +411,7 @@ reviewed and approved.
 
 The Load Testing Workflow executes multiple k6 load scenarios against the mock environment and aggregates the results into a consolidated summary report.
 
-For details of the load testing architecture and local execution, see [Load Testing Suite](load-testing.md).
+For details of the load testing architecture, scenarios and metrics, see [Load Testing Suite](load-testing.md).
 
 The workflow is triggered manually through GitHub Actions.
 
