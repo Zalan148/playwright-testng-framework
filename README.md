@@ -7,6 +7,7 @@
 * High-level Architecture
 * Example Screenshot
 * Prerequisites
+* Configuration
 * Quick Start
 * Documentation Links
 * Author
@@ -100,6 +101,22 @@ mvn -version
 node -v
 npm -v
 ```
+## Configuration
+
+The framework is configured to execute against the local environment by default.
+
+Before running the framework, create the following files from the provided examples:
+
+<project-root>/.env.example
+→ <project-root>/.env
+
+<project-root>/src/test/resources/config/secrets.local.example.json
+→ <project-root>/src/test/resources/config/secrets.local.json
+
+Additional example configuration files are provided for dev, qa, stage and prod environments to demonstrate 
+environment-specific configuration patterns.
+
+The example files contain working default values and can be used without modification.
 
 ## Quick Start
 
