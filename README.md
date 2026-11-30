@@ -106,13 +106,13 @@ npm -v
 The framework is configured to execute against the local environment by default.
 
 Before running the framework, create the following files from the provided examples:
-
+```text
 <project-root>/.env.example
 → <project-root>/.env
 
 <project-root>/src/test/resources/config/secrets.local.example.json
 → <project-root>/src/test/resources/config/secrets.local.json
-
+```
 Additional example configuration files are provided for dev, qa, stage and prod environments to demonstrate 
 environment-specific configuration patterns.
 
