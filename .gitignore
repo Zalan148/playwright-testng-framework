@@ -47,3 +47,8 @@ src/test/resources/config/secrets.local.json
 src/test/resources/config/secrets.prod.json
 src/test/resources/config/secrets.qa.json
 src/test/resources/config/secrets.stage.json
+node_modules/
+.allure/
+test-output.log
+reports/*
+!reports/.gitkeep
