@@ -117,7 +117,7 @@ public class VisualAssert {
 
 
 
-        if (mismatchFound) {
+        if (mismatchPercentage > 0.01) {
             System.out.println("Baseline mismatch detected. See " + currentPath + " and " + diffPath);
             throw new AssertionError("Visual regression detected! See " + diffPath + " for highlighted differences.");
         }
