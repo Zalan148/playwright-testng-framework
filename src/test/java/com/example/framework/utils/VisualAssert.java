@@ -83,6 +83,8 @@ public class VisualAssert {
         );
 
         boolean mismatchFound = false;
+        int mismatchedPixels = 0;
+
 
         for (int y = 0; y < baselineImg.getHeight(); y++) {
             for (int x = 0; x < baselineImg.getWidth(); x++) {
@@ -94,6 +96,7 @@ public class VisualAssert {
                 } else {
                     diffImg.setRGB(x, y, Color.RED.getRGB());
                     mismatchFound = true;
+                    mismatchedPixels++;
                 }
             }
         }
@@ -101,6 +104,18 @@ public class VisualAssert {
 
         ImageIO.write(diffImg, "png", diffPath.toFile());
         System.out.println("Diff screenshot saved at: " + diffPath.toAbsolutePath());
+
+        long totalPixels =
+                (long) baselineImg.getWidth() * baselineImg.getHeight();
+
+        double mismatchPercentage =
+                (mismatchedPixels * 100.0) / totalPixels;
+
+        System.out.println("Mismatched pixels: " + mismatchedPixels);
+        System.out.println("Total pixels: " + totalPixels);
+        System.out.println("Mismatch percentage: " + mismatchPercentage + "%");
+
+
 
         if (mismatchFound) {
             System.out.println("Baseline mismatch detected. See " + currentPath + " and " + diffPath);
