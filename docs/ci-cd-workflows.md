@@ -87,7 +87,7 @@ From the project root directory, run:
 
 ### Workflow File
 
-1. .github/workflows/testng.yml
+1. .github/workflows/test-suite.yml
 
 ---
 

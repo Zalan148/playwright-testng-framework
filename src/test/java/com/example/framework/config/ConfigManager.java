@@ -37,11 +37,6 @@ public class ConfigManager {
         return getProperties().getProperty(key);
     }
 
-    public static String getBaseUrl() {
-        String env = get("env").toLowerCase();
-        return get("baseUrl." + env);
-    }
-
     public static String getSecret(String key){
         return System.getenv(key);
     }
