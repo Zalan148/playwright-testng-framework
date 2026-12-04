@@ -6,6 +6,7 @@
     </listeners>
 
     <test name="Performance Tests">
+        <parameter name="browser" value="chromium"/>
         <classes>
             <class name="com.example.tests.performance.PerformanceTest"/>
         </classes>

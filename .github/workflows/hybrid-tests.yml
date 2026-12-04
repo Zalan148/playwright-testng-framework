@@ -60,7 +60,7 @@ jobs:
           elif [ "${{ matrix.browser }}" = "chromium" ]; then
             mvn test -Dsurefire.suiteXmlFiles=testng-chromium-hybrid.xml -Dbrowser=chromium -Dheadless=true
           else
-            mvn test -Dsurefire.suiteXmlFiles=testng-webkit-hybrid.xml -Dbrowser=webkit -Dheadless=true
+            mvn test -Dsurefire.suiteXmlFiles=testng-webkit-hybrid.xml -Dheadless=true
           fi
 
       - name: Add environment info

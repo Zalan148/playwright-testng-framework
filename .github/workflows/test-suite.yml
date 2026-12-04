@@ -125,7 +125,7 @@ jobs:
           sleep 5
 
       - name: Run Performance TestNG suite
-        run: mvn test -DsuiteXmlFile=testng-performance.xml -Dbrowser=chromium -Dheadless=true
+        run: mvn test -DsuiteXmlFile=testng-performance.xml -Dheadless=true
 
       - name: Add environment info
         run: |

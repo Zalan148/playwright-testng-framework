@@ -6,7 +6,7 @@ WORKDIR /app
 # Copy Maven project files
 COPY pom.xml .
 COPY src ./src
-COPY testng.xml .
+COPY testng-chromium.xml .
 COPY server.js .
 COPY db.json .
 COPY public ./public
@@ -39,7 +39,6 @@ RUN cd /app && npm init -y && npm install json-server@0.17.4
 
 EXPOSE 3001
 
-ENV TEST_BROWSER=chromium
 ENV TEST_HEADLESS=true
 
 # Start mock server and run tests
@@ -49,5 +48,5 @@ CMD nohup node server.js & \
       echo "Waiting for API server..."; \
       sleep 2; \
     done && \
-    mvn test -DsuiteXmlFile=testng.xml -Dbrowser=$TEST_BROWSER -Dheadless=$TEST_HEADLESS
+    mvn test -DsuiteXmlFile=testng-chromium.xml -Dheadless=$TEST_HEADLESS
 

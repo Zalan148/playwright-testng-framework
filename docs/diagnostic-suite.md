@@ -88,19 +88,13 @@ Remove any existing test artifacts:
 
 **Execute the Suite**
 
-Run the suite against one of the supported browsers:
+The diagnostic suite is configured to execute against Chromium.
 
-Chromium
+### Run Diagnostic Suite
 
-1. `mvn test -DsuiteXmlFile=testng-diagnostic.xml -Dbrowser=chromium`
-
-Firefox
-
-1. `mvn test -DsuiteXmlFile=testng-diagnostic.xml -Dbrowser=firefox`
-
-WebKit
-
-1. `mvn test -DsuiteXmlFile=testng-diagnostic.xml -Dbrowser=webkit`
+```bash
+mvn test -DsuiteXmlFile=testng-diagnostic.xml
+```
 
 **Generate the Allure Report**
 
