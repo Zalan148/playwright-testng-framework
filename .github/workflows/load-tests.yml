@@ -20,6 +20,10 @@ jobs:
           cp .env.example .env
           cp src/test/resources/config/secrets.local.example.json src/test/resources/config/secrets.local.json
 
+      - name: Install dependencies
+        run: |
+          npm install
+
       - name: Install k6
         run: |
           sudo apt-get update
