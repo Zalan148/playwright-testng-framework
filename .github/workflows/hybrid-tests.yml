@@ -56,9 +56,9 @@ jobs:
       - name: Run Hybrid TestNG suite
         run: |
           if [ "${{ matrix.browser }}" = "firefox" ]; then
-            mvn test -Dsurefire.suiteXmlFiles=testng-firefox-hybrid.xml -Dbrowser=firefox -Dheadless=true -Ddataproviderthreadcount=1 -DforkCount=1
+            mvn test -Dsurefire.suiteXmlFiles=testng-firefox-hybrid.xml -Dheadless=true -Ddataproviderthreadcount=1 -DforkCount=1
           elif [ "${{ matrix.browser }}" = "chromium" ]; then
-            mvn test -Dsurefire.suiteXmlFiles=testng-chromium-hybrid.xml -Dbrowser=chromium -Dheadless=true
+            mvn test -Dsurefire.suiteXmlFiles=testng-chromium-hybrid.xml -Dheadless=true
           else
             mvn test -Dsurefire.suiteXmlFiles=testng-webkit-hybrid.xml -Dheadless=true
           fi
