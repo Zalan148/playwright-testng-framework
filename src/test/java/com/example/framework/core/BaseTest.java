@@ -8,10 +8,8 @@ import com.microsoft.playwright.*;
 import io.qameta.allure.Allure;
 import org.slf4j.Logger;
 import org.testng.ITestResult;
-import org.testng.annotations.AfterMethod;
-import org.testng.annotations.BeforeClass;
-import org.testng.annotations.BeforeMethod;
-import org.testng.annotations.Parameters;
+import org.testng.annotations.*;
+
 import java.io.ByteArrayInputStream;
 import java.io.File;
 import java.lang.reflect.Method;
@@ -48,7 +46,7 @@ public class BaseTest {
 
     @BeforeMethod(alwaysRun = true)
     @Parameters("browser")
-    public void setUp(String browserParameter, Method method, ITestResult result) {
+    public void setUp(@Optional("chromium") String browserParameter, Method method, ITestResult result) {
         consoleLogs.clear();
         Allure.parameter("browser", browserParameter);
         log.info("Starting test {} on thread {}",
