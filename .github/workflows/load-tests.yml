@@ -18,8 +18,7 @@ jobs:
       - name: Create configuration files
         run: |
           cp .env.example .env
-          cp src/test/resources/config/secrets.local.example.json 
-          src/test/resources/config/secrets.local.json
+          cp src/test/resources/config/secrets.local.example.json src/test/resources/config/secrets.local.json
 
       - name: Install k6
         run: |
@@ -49,6 +48,11 @@ jobs:
     steps:
       - name: Checkout repo
         uses: actions/checkout@v4
+
+      - name: Create configuration files
+        run: |
+          cp .env.example .env
+          cp src/test/resources/config/secrets.local.example.json src/test/resources/config/secrets.local.json
 
       - name: Download all k6 results
         uses: actions/download-artifact@v4

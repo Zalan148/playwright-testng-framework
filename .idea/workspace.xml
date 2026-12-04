@@ -8,12 +8,9 @@
       <change beforePath="$PROJECT_DIR$/.github/workflows/diagnostic.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/diagnostic.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.github/workflows/docker-tests.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/docker-tests.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.github/workflows/hybrid-tests.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/hybrid-tests.yml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.github/workflows/load-tests.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/load-tests.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.github/workflows/test-suite.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/test-suite.yml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.github/workflows/visual-regression.yml" beforeDir="false" afterPath="$PROJECT_DIR$/.github/workflows/visual-regression.yml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/ci-cd-workflows.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/ci-cd-workflows.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/java/com/example/framework/config/ConfigManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/example/framework/config/ConfigManager.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/test/resources/config.properties" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/resources/config.properties" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
