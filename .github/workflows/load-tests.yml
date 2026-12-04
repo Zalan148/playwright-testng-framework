@@ -33,6 +33,7 @@ jobs:
         run: |
          nohup node server.js &
           sleep 5
+          cat server.log
 
       - name: Run k6 load test
         run: k6 run load-tests/${{ matrix.script }} --out json=results-${{ matrix.script }}.json
