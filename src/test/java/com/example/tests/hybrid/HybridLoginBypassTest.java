@@ -25,7 +25,7 @@
  *    (this serves both API endpoints and static frontend on http://localhost:3001)
  *
  * 2. Run the TestNG suite from IntelliJ or via Maven:
- *    mvn test -DsuiteXmlFile=testng.xml
+ *    mvn test -DsuiteXmlFile=testng-chromium.xml
  *
  * 3. Tests will call the mock API, inject data into localStorage, and verify UI elements
  *    on the mock frontend pages.
