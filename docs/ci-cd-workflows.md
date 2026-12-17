@@ -278,6 +278,107 @@ complete control over test data and workflows.
 ![hybrid-reporting.jpg](../images/hybrid-reporting.jpg)
 
 ---
+## API Functional Workflow
+
+### Overview
+
+The API Functional Workflow executes nine standalone API tests covering POST, GET and DELETE operations for users, 
+products and orders.
+
+The tests use Playwright APIRequestContext and TestNG to validate HTTP responses and returned data without requiring 
+browser interaction.
+
+For details of the API Functional Testing Suite, see [API Functional Suite](api-functional-suite.md).
+
+The workflow can be triggered automatically on push and pull request events targeting the main branch or manually 
+through the GitHub Actions interface.
+
+### Workflow Coverage
+
+The workflow executes three API functional test classes:
+
+* UserApiTest: 3 tests
+* ProductApiTest: 3 tests
+* OrderApiTest: 3 tests
+
+The tests validate:
+
+* Resource creation using POST
+* Resource retrieval using GET
+* Resource deletion using DELETE
+* HTTP response status codes
+* Returned resource data
+* Test data cleanup
+
+### Workflow Structure
+
+The workflow consists of:
+
+1. Repository checkout
+2. Java 21 and Node.js 24 setup
+3. Dependency installation
+4. Mock API server startup
+5. API Functional TestNG suite execution
+6. Allure report generation
+7. Uploading Allure artifacts
+
+The suite executes against the Node.js/json-server mock environment.
+
+Browser installation and cross-browser execution are not required.
+
+### Workflow Artifacts
+
+The workflow generates two artifacts:
+
+* allure-results-api-functional: Raw Allure test results
+* allure-report-api-functional: Generated Allure HTML report
+
+### Viewing the Allure Report
+
+After downloading and extracting the allure-report-api-functional artifact:
+
+1. Open a terminal.
+
+2. Navigate to the extracted directory:
+
+   ```bash
+   cd ~/Downloads/allure-report-api-functional
+   ```
+
+3. Start a local web server:
+
+   ```bash
+   python3 -m http.server 8000
+   ```
+
+4. Open a browser and navigate to:
+
+   http://localhost:8000
+
+
+Note: Any available port may be used instead of 8000.
+
+### Regenerating the Report Locally
+
+Download the allure-results-api-functional artifact and extract its contents into:
+
+<project-root>/target/allure-results
+
+From the project root directory, run:
+
+`mvn allure:serve`
+
+### Workflow File
+
+`.github/workflows/api-functional.yml`
+
+### Notes
+
+* The suite executes independently of UI and hybrid testing.
+* Each test manages its own test data creation and cleanup.
+* The workflow has been verified successfully in GitHub Actions.
+
+---
 ## Visual Regression Workflow
 
 ### Overview

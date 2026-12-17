@@ -17,7 +17,7 @@
 A Java-based automation framework built with Playwright and TestNG demonstrating:
 
 * UI Automation
-* API Testing
+* API Functional Testing
 * Hybrid API + UI Testing
 * Visual Regression Testing
 * Performance Testing
@@ -137,6 +137,10 @@ Run Chromium suite:
 ```bash
 mvn test -DsuiteXmlFile=testng-chromium.xml
 ```
+Run API functional suite:
+```bash
+mvn test -DsuiteXmlFile=testng-api.xml
+```
 
 Generate report:
 ```bash
@@ -148,6 +152,7 @@ mvn allure:serve
 Detailed documentation is available for each framework capability:
 
 - [Functional Suite](docs/functional-suite.md)
+- [API Functional Suite](docs/api-functional-suite.md)
 - [Diagnostic Suite](docs/diagnostic-suite.md)
 - [Hybrid Suite](docs/hybrid-suite.md)
 - [Visual Regression](docs/visual-regression.md)
