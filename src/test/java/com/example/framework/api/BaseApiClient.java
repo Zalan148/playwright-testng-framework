@@ -11,11 +11,12 @@ public class BaseApiClient {
     protected final Environment env;
     protected final APIRequestContext request;
     protected final ApiSecrets apiSecrets;
+    protected final Playwright playwright;
 
     public BaseApiClient(Environment env, ApiSecrets apiSecrets) {
         this.env = env;
         this.apiSecrets = apiSecrets;
-        Playwright playwright = Playwright.create();
+        this.playwright = Playwright.create();
         // Version only supports this simple context creation
         this.request = playwright.request().newContext();
     }
@@ -29,5 +30,13 @@ public class BaseApiClient {
         // Add API secrets (token, admin creds, etc.)
         options.setHeader("Authorization", "Bearer " + apiSecrets.getApiToken());
         return options;
+    }
+
+    public void close() {
+        try {
+            request.dispose();
+        } finally {
+            playwright.close();
+        }
     }
 }

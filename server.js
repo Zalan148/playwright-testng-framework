@@ -26,6 +26,9 @@ server.post('/orders', (req, res) => {
     status: 'CREATED'
   };
 
+  // Persist the order to db.json
+  router.db.get('orders').push(order).write();
+
   res.status(201).json(order);
 });
 
