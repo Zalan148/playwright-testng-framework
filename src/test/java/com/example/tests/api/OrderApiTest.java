@@ -48,14 +48,6 @@ public class OrderApiTest extends BaseApiTest {
         // Save ID for cleanup
         createdOrderId = createdOrder.getId();
 
-        System.out.println("Created Order ID: " + createdOrderId);
-
-        APIResponse getResponse =
-                orderClient.getOrderById(createdOrderId);
-
-        System.out.println("GET Order Status: " + getResponse.status());
-        System.out.println("GET Order Response: " + getResponse.text());
-
         // Assert: Validate returned order data
         Assert.assertNotNull(
                 createdOrderId,

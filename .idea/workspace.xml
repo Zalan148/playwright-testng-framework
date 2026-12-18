@@ -5,10 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="24ff1a2c-bfd6-4729-a539-b4b70a564a29" name="Changes" comment="Module 1 — Core Framework Foundation">
-      <change afterPath="$PROJECT_DIR$/docs/api-functional-suite.md" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/docs/ci-cd-workflows.md" beforeDir="false" afterPath="$PROJECT_DIR$/docs/ci-cd-workflows.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/com/example/tests/api/OrderApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/com/example/tests/api/OrderApiTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -51,61 +49,61 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ASKED_MARK_IGNORED_FILES_AS_EXCLUDED&quot;: &quot;true&quot;,
-    &quot;Application.PlaywrightStartupTest.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
-    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
-    &quot;TestNG./Users/zalanwadood/IdeaProjects/playwright-testng-framework/src/test/resources/testng.xml.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG./Users/zalanwadood/IdeaProjects/playwright-testng-framework/testng-suite/testng-login.xml.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG./Users/zalanwadood/IdeaProjects/playwright-testng-framework/testng-suites/diagnostic.xml.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG./Users/zalanwadood/IdeaProjects/playwright-testng-framework/testng-suites/testng-login.xml.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG./Users/zalanwadood/IdeaProjects/playwright-testng-framework/testng.xml.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.ApiSmokeTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.ApiUiFlowTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.CartTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.CheckoutTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.DataFactorySmokeTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.EnvironmentSmokeTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.HybridLoginBypassTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.HybridOrderFlowTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.HybridProductFlowTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.HybridUserFlowTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.InventoryTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.Login Suite.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.LoginTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.LoginTest.failingTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.LoginTest.invalidLoginShowsErrorMessage.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.LoginTest.validLoginNavigatesToInventoryPage.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.OrderApiTest.createOrderSuccessfully.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.OrderApiTest.deleteOrderSuccessfully.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.OrderApiTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.OrderApiTest.getOrderByIdSuccessfully.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.ProductApiTest.createProductSuccessfully.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.ProductApiTest.deleteProductSuccessfully.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.ProductApiTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.ProductApiTest.getProductByIdSuccessfully.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.Run as TestNG.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.ScreenshotTest.failingTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.TeardownValidationTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.UserApiTest.createUserSuccessfully.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.UserApiTest.deleteUserSuccessfully.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.UserApiTest.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.UserApiTest.getUserByIdSuccessfully.executor&quot;: &quot;Run&quot;,
-    &quot;TestNG.VisualRegressionTest.executor&quot;: &quot;Debug&quot;,
-    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;/Users/zalanwadood/IdeaProjects/playwright-testng-framework/pom.xml&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;Modules&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.15&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;terminal&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_MARK_IGNORED_FILES_AS_EXCLUDED": "true",
+    "Application.PlaywrightStartupTest.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "TestNG./Users/zalanwadood/IdeaProjects/playwright-testng-framework/src/test/resources/testng.xml.executor": "Run",
+    "TestNG./Users/zalanwadood/IdeaProjects/playwright-testng-framework/testng-suite/testng-login.xml.executor": "Run",
+    "TestNG./Users/zalanwadood/IdeaProjects/playwright-testng-framework/testng-suites/diagnostic.xml.executor": "Run",
+    "TestNG./Users/zalanwadood/IdeaProjects/playwright-testng-framework/testng-suites/testng-login.xml.executor": "Run",
+    "TestNG./Users/zalanwadood/IdeaProjects/playwright-testng-framework/testng.xml.executor": "Run",
+    "TestNG.ApiSmokeTest.executor": "Run",
+    "TestNG.ApiUiFlowTest.executor": "Run",
+    "TestNG.CartTest.executor": "Run",
+    "TestNG.CheckoutTest.executor": "Run",
+    "TestNG.DataFactorySmokeTest.executor": "Run",
+    "TestNG.EnvironmentSmokeTest.executor": "Run",
+    "TestNG.HybridLoginBypassTest.executor": "Run",
+    "TestNG.HybridOrderFlowTest.executor": "Run",
+    "TestNG.HybridProductFlowTest.executor": "Run",
+    "TestNG.HybridUserFlowTest.executor": "Run",
+    "TestNG.InventoryTest.executor": "Run",
+    "TestNG.Login Suite.executor": "Run",
+    "TestNG.LoginTest.executor": "Run",
+    "TestNG.LoginTest.failingTest.executor": "Run",
+    "TestNG.LoginTest.invalidLoginShowsErrorMessage.executor": "Run",
+    "TestNG.LoginTest.validLoginNavigatesToInventoryPage.executor": "Run",
+    "TestNG.OrderApiTest.createOrderSuccessfully.executor": "Run",
+    "TestNG.OrderApiTest.deleteOrderSuccessfully.executor": "Run",
+    "TestNG.OrderApiTest.executor": "Run",
+    "TestNG.OrderApiTest.getOrderByIdSuccessfully.executor": "Run",
+    "TestNG.ProductApiTest.createProductSuccessfully.executor": "Debug",
+    "TestNG.ProductApiTest.deleteProductSuccessfully.executor": "Run",
+    "TestNG.ProductApiTest.executor": "Run",
+    "TestNG.ProductApiTest.getProductByIdSuccessfully.executor": "Run",
+    "TestNG.Run as TestNG.executor": "Run",
+    "TestNG.ScreenshotTest.failingTest.executor": "Run",
+    "TestNG.TeardownValidationTest.executor": "Run",
+    "TestNG.UserApiTest.createUserSuccessfully.executor": "Run",
+    "TestNG.UserApiTest.deleteUserSuccessfully.executor": "Run",
+    "TestNG.UserApiTest.executor": "Run",
+    "TestNG.UserApiTest.getUserByIdSuccessfully.executor": "Run",
+    "TestNG.VisualRegressionTest.executor": "Debug",
+    "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/Users/zalanwadood/IdeaProjects/playwright-testng-framework/pom.xml",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "terminal"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="$PROJECT_DIR$/src/test/resources/baseline/webkit" />
@@ -115,24 +113,7 @@
       <recent name="$PROJECT_DIR$/images" />
     </key>
   </component>
-  <component name="RunManager" selected="TestNG.OrderApiTest">
-    <configuration name="ApiUiFlowTest" type="TestNG" temporary="true" nameIsGenerated="true">
-      <module name="playwright-testng-framework" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.example.tests.hybrid.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="com.example.tests.hybrid" />
-      <option name="MAIN_CLASS_NAME" value="com.example.tests.hybrid.ApiUiFlowTest" />
-      <option name="TEST_OBJECT" value="CLASS" />
-      <properties />
-      <listeners />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
+  <component name="RunManager" selected="TestNG.OrderApiTest.createOrderSuccessfully">
     <configuration name="Login Suite" type="TestNG">
       <module name="playwright-testng-framework" />
       <shortenClasspath name="NONE" />
@@ -223,21 +204,39 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="ProductApiTest.createProductSuccessfully" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="playwright-testng-framework" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.tests.api.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.example.tests.api" />
+      <option name="MAIN_CLASS_NAME" value="com.example.tests.api.ProductApiTest" />
+      <option name="METHOD_NAME" value="createProductSuccessfully" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <list>
       <item itemvalue="TestNG.Login Suite" />
+      <item itemvalue="TestNG.ProductApiTest.createProductSuccessfully" />
       <item itemvalue="TestNG.OrderApiTest" />
       <item itemvalue="TestNG.OrderApiTest.createOrderSuccessfully" />
       <item itemvalue="TestNG.OrderApiTest.deleteOrderSuccessfully" />
       <item itemvalue="TestNG.OrderApiTest.getOrderByIdSuccessfully" />
-      <item itemvalue="TestNG.ApiUiFlowTest" />
     </list>
     <recent_temporary>
       <list>
+        <item itemvalue="TestNG.OrderApiTest.createOrderSuccessfully" />
+        <item itemvalue="TestNG.ProductApiTest.createProductSuccessfully" />
         <item itemvalue="TestNG.OrderApiTest" />
         <item itemvalue="TestNG.OrderApiTest.deleteOrderSuccessfully" />
         <item itemvalue="TestNG.OrderApiTest.getOrderByIdSuccessfully" />
-        <item itemvalue="TestNG.OrderApiTest.createOrderSuccessfully" />
-        <item itemvalue="TestNG.ApiUiFlowTest" />
       </list>
     </recent_temporary>
   </component>
