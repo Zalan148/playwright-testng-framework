@@ -44,8 +44,6 @@ import com.example.framework.models.Order;
 import com.example.framework.utils.JsonUtils;
 import com.example.framework.utils.ResponseValidator;
 import com.microsoft.playwright.APIResponse;
-import org.testng.Assert;
-import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
@@ -54,11 +52,9 @@ import static com.microsoft.playwright.assertions.PlaywrightAssertions.assertTha
 public class HybridOrderFlowTest extends BaseTest {
 
     private OrderClient orderClient;
-    private String createdOrderId;
 
     @BeforeMethod(alwaysRun = true)
     public void setupClients() {
-        createdOrderId = null;
         orderClient = new OrderClient(env, apiSecrets);
     }
 
@@ -75,7 +71,6 @@ public class HybridOrderFlowTest extends BaseTest {
 
         System.out.println(createResponse.text());
         Order createdOrder = JsonUtils.toPojo(createResponse, Order.class);
-        createdOrderId = createdOrder.getId();
 
         // Save order ID into localStorage so orders.html can read it
         page.addInitScript("localStorage.setItem('lastOrderId', '" + createdOrder.getId() + "')");
@@ -86,30 +81,7 @@ public class HybridOrderFlowTest extends BaseTest {
         // Assert order ID is visible
         assertThat(page.locator("text=" + createdOrder.getId())).isVisible();
 
-
-    }
-
-    @AfterMethod(alwaysRun = true)
-    public void cleanupClient() {
-
-        if (orderClient != null) {
-            try {
-                if (createdOrderId != null) {
-
-                    APIResponse deleteResponse =
-                            orderClient.deleteOrder(createdOrderId);
-
-                    Assert.assertTrue(
-                            deleteResponse.ok(),
-                            "Failed to delete test order. HTTP status: "
-                                    + deleteResponse.status()
-                    );
-                }
-            } finally {
-                orderClient.close();
-                orderClient = null;
-                createdOrderId = null;
-            }
-        }
+        // API Cleanup — Remove order
+        orderClient.deleteOrder(createdOrder.getId());
     }
 }

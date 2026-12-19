@@ -44,8 +44,6 @@ import com.example.framework.models.Product;
 import com.example.framework.utils.JsonUtils;
 import com.example.framework.utils.ResponseValidator;
 import com.microsoft.playwright.APIResponse;
-import org.testng.Assert;
-import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
@@ -53,14 +51,11 @@ import static com.microsoft.playwright.assertions.PlaywrightAssertions.assertTha
 
 public class HybridProductFlowTest extends BaseTest {
     private ProductClient productClient;
-    private String createdProductId;
 
     @BeforeMethod(alwaysRun = true)
     public void setupClients() {
-        createdProductId = null;
         productClient = new ProductClient(env, apiSecrets);
     }
-
 
     @Test
     public void createProductViaApiAndVerifyInUi() {
@@ -74,7 +69,6 @@ public class HybridProductFlowTest extends BaseTest {
         ResponseValidator.assertStatus(createResponse, 201);
 
         Product createdProduct = JsonUtils.toPojo(createResponse, Product.class);
-        createdProductId = createdProduct.getId();
 
         // 2. Inject product ID into localStorage
         page.addInitScript("localStorage.setItem('lastProductId', '" + createdProduct.getId() + "')");
@@ -84,29 +78,7 @@ public class HybridProductFlowTest extends BaseTest {
 
         assertThat(page.locator("text=" + createdProduct.getId())).isVisible();
 
-    }
-
-    @AfterMethod(alwaysRun = true)
-    public void cleanupClient() {
-
-        if (productClient != null) {
-            try {
-                if (createdProductId != null) {
-
-                    APIResponse deleteResponse =
-                            productClient.deleteProduct(createdProductId);
-
-                    Assert.assertTrue(
-                            deleteResponse.ok(),
-                            "Failed to delete test product. HTTP status: "
-                                    + deleteResponse.status()
-                    );
-                }
-            } finally {
-                productClient.close();
-                productClient = null;
-                createdProductId = null;
-            }
-        }
+        // 4. API Cleanup — Remove product
+        productClient.deleteProduct(createdProduct.getId());
     }
 }

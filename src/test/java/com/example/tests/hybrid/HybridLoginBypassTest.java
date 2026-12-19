@@ -42,7 +42,6 @@ import com.example.framework.core.BaseTest;
 import com.example.framework.utils.JsonUtils;
 import com.example.framework.utils.ResponseValidator;
 import com.microsoft.playwright.APIResponse;
-import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
@@ -77,14 +76,4 @@ public class HybridLoginBypassTest extends BaseTest {
         // 4. UI Verification — Confirm dashboard loads
         assertThat(page.locator("div.inventory_list")).isVisible();
     }
-
-    @AfterMethod(alwaysRun = true)
-    public void cleanupClient() {
-        if (authClient != null) {
-            authClient.close();
-        }
-    }
-
-
-
 }

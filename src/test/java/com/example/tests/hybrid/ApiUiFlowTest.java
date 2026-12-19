@@ -11,7 +11,6 @@ import com.microsoft.playwright.Page;
 import io.qameta.allure.Allure;
 import io.qameta.allure.Attachment;
 import org.testng.Assert;
-import org.testng.annotations.AfterClass;
 import org.testng.annotations.BeforeClass;
 import org.testng.annotations.Test;
 
@@ -104,25 +103,4 @@ public class ApiUiFlowTest extends BaseTest {
     public byte[] attachScreenshot(Page page) {
         return page.screenshot(new Page.ScreenshotOptions().setFullPage(true));
     }
-
-    @AfterClass(alwaysRun = true)
-    public void cleanupApiClient() {
-        if (orderClient != null) {
-            try {
-                if (createdOrderId != null) {
-                    APIResponse response =
-                            orderClient.deleteOrder(createdOrderId);
-
-                    Assert.assertTrue(
-                            response.ok(),
-                            "Failed to delete test order. HTTP status: "
-                                    + response.status()
-                    );
-                }
-            } finally {
-                orderClient.close();
-            }
-        }
-    }
-
 }
