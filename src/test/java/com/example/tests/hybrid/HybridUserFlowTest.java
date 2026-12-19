@@ -44,6 +44,8 @@ import com.example.framework.models.User;
 import com.example.framework.utils.JsonUtils;
 import com.example.framework.utils.ResponseValidator;
 import com.microsoft.playwright.APIResponse;
+import org.testng.Assert;
+import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
@@ -51,9 +53,11 @@ import static com.microsoft.playwright.assertions.PlaywrightAssertions.assertTha
 
 public class HybridUserFlowTest extends BaseTest {
     private UserClient userClient;
+    private String createdUserId;
 
     @BeforeMethod(alwaysRun = true)
     public void setupClients() {
+        createdUserId = null;
         userClient = new UserClient(env, apiSecrets);
     }
 
@@ -68,6 +72,7 @@ public class HybridUserFlowTest extends BaseTest {
         ResponseValidator.assertStatus(createResponse, 201);
 
         User createdUser = JsonUtils.toPojo(createResponse, User.class);
+        createdUserId = createdUser.getId();
 
         // 2. Inject credentials into localStorage
         page.addInitScript("localStorage.setItem('username', '" + createdUser.getUsername() + "')");
@@ -83,7 +88,29 @@ public class HybridUserFlowTest extends BaseTest {
         // 4. UI Verification — Confirm dashboard loads
         assertThat(page.locator("text=Dashboard")).isVisible();
 
-        // 5. API Cleanup — Remove user
-        userClient.deleteUser(createdUser.getId());
+    }
+
+    @AfterMethod(alwaysRun = true)
+    public void cleanupClient() {
+
+        if (userClient != null) {
+            try {
+                if (createdUserId != null) {
+
+                    APIResponse deleteResponse =
+                            userClient.deleteUser(createdUserId);
+
+                    Assert.assertTrue(
+                            deleteResponse.ok(),
+                            "Failed to delete test user. HTTP status: "
+                                    + deleteResponse.status()
+                    );
+                }
+            } finally {
+                userClient.close();
+                userClient = null;
+                createdUserId = null;
+            }
+        }
     }
 }
